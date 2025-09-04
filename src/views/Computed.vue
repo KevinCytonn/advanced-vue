@@ -4,10 +4,14 @@
     <ul>
       <li v-for="user in filteredUsers" :key="user">{{ user }}</li>
     </ul>
+     <h2>Count: {{ count }}</h2>
   </div>
 </template>
 
+
+
 <script>
+import { mapState } from 'vuex/dist/vuex.common.js';
 export default {
   data() {
     return {
@@ -20,8 +24,11 @@ export default {
       return this.users.filter(user =>
         user.toLowerCase().includes(this.search.toLowerCase())
       )
-    }
-  }
+    },
+    ...mapState(['count'])
+   
+  },
+  
 }
 </script>
 <style>

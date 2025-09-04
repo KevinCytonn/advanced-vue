@@ -1,35 +1,14 @@
 <template>
   <div id="app">
-    <Computed/>
-    <watchers/>
-    <Parent/>
+    <nav>
+      <router-link to="/">Home</router-link> |
+      <router-link to='/watchers'>Watchers</router-link>
+       <router-link to='/lifecycle'>lifecycle</router-link>
+           <router-link to='/states'>states</router-link>
+    </nav>
+    <router-view/>
   </div>
 </template>
-
-<script>
-import Computed from './Computed.vue';
-import Watchers from './Watchers.vue';
-import Parent from './Parent.vue';
-
-export default {
-  name: 'App',
-  components: {
-    Computed,
-    Watchers,
-    Parent
-    
-  },
-  data(){
-    return{
-      showPopUp:false
-    }
-  },
- 
-}
-  
-
-
-</script>
 
 <style>
 #app {
@@ -38,6 +17,19 @@ export default {
   -moz-osx-font-smoothing: grayscale;
   text-align: center;
   color: #2c3e50;
-  margin-top: 60px;
+}
+
+nav {
+  padding: 30px;
+}
+nav a {
+  font-weight: bold;
+  color: #2c3e50;
+  margin: 0 10px; /* space left and right */
+}
+
+
+nav a.router-link-exact-active {
+  color: #42b983;
 }
 </style>

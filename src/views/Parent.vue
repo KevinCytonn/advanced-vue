@@ -7,9 +7,10 @@
 </template>
 <script>
 
-import Child from './Child.vue'
+import Child from '../components/Child.vue'
 
 export default {
+
     components:{
  Child
 },
