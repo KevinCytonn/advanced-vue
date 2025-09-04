@@ -1,19 +1,34 @@
 <template>
   <div id="app">
-    <img alt="Vue logo" src="./assets/logo.png">
-    <HelloWorld msg="Welcome to Your Vue.js App"/>
+    <Computed/>
+    <watchers/>
+    <Parent/>
   </div>
 </template>
 
 <script>
-import HelloWorld from './components/HelloWorld.vue'
+import Computed from './Computed.vue';
+import Watchers from './Watchers.vue';
+import Parent from './Parent.vue';
 
 export default {
   name: 'App',
   components: {
-    HelloWorld
-  }
+    Computed,
+    Watchers,
+    Parent
+    
+  },
+  data(){
+    return{
+      showPopUp:false
+    }
+  },
+ 
 }
+  
+
+
 </script>
 
 <style>
