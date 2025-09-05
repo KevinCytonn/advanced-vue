@@ -2,9 +2,9 @@
   <div id="app">
     <nav>
       <router-link to="/">Home</router-link> |
-      <router-link to='/watchers'>Watchers</router-link>
+      <!-- <router-link to='/watchers'>Watchers</router-link>
        <router-link to='/lifecycle'>lifecycle</router-link>
-           <router-link to='/states'>states</router-link>
+           <router-link to='/states'>states</router-link> -->
     </nav>
     <router-view/>
   </div>
